@@ -1,6 +1,6 @@
 /* Karel Chromý, executive site. Design tokens in DESIGN_SYSTEM.md */
 :root{
-  --bg:#FCE7F0; --bg-2:#F9D5E5; --text:#3B0A22; --text-2:#7A2E52; --muted:#A0607F; --line:#F0B7CE; --accent:#E0457B;
+  --bg:#FFD1E3; --bg-2:#FFB8D4; --text:#4A0628; --text-2:#9C1B5B; --muted:#B4497C; --line:#F59BC1; --accent:#FF2E88;
   --head:"Geist","Manrope",ui-sans-serif,system-ui,sans-serif;
   --body:"Inter",ui-sans-serif,system-ui,sans-serif;
   --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
@@ -48,7 +48,7 @@ h1{font:600 clamp(52px,7.4vw,104px)/.95 var(--head);letter-spacing:-.045em;margi
 .btn:hover{background:transparent;color:var(--text)}
 .link{font:500 15px/1 var(--body);color:var(--text);text-decoration:underline;text-decoration-color:var(--muted)}
 .link:hover{text-decoration-color:var(--accent)}
-.portrait{position:absolute;z-index:1;right:max(0px,calc((100vw - var(--max))/2 - var(--pad) - 40px));bottom:0;height:94%;max-height:1120px;pointer-events:none;
+.portrait{position:absolute;z-index:1;right:max(0px,calc((100vw - var(--max))/2 - var(--pad) - 40px));bottom:0;height:88%;max-height:1120px;pointer-events:none;
   -webkit-mask-image:linear-gradient(to top,transparent 0,#000 22%),linear-gradient(to right,transparent 0,#000 18%);-webkit-mask-composite:source-in;
   mask-image:linear-gradient(to top,transparent 0,#000 22%),linear-gradient(to right,transparent 0,#000 18%);mask-composite:intersect}
 .portrait img{display:block;height:100%;width:auto;filter:contrast(1.04)}
